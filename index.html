@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GM Techware Solution</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>GM Techware Solution</h1>
+        <nav>
+            <ul>
+                <li class="nav-li">Home</li>
+                <li class="nav-li">About Us</li>
+                <li class="nav-li"><a href="#servicesHeading">Services</a></li>
+                <li class="nav-li">Contact Us</li>
+            </ul>
+        </nav>
+    </div>
+    <main>
+        <img class="main-img"
+            src="https://cdn.searchenginejournal.com/wp-content/uploads/2022/01/about-us-page-examples-1-61fd8f9784626-sej.jpg"
+            alt="Marketing Image">
+    </main>
+
+    <div class="Services">
+        <h1 id="servicesHeading" >Our Services</h1>
+        <p id="servicesParagraph">We provide a wide range of services to help your business grow and succeed in the
+            digital world.</p>
+        <div class="serviceContainer">
+            <div class="serviceContainerItems">
+                <img src="https://cdn-icons-png.flaticon.com/512/2554/2554812.png" alt="Design Image">
+                <h3>Designing</h3>
+                <p>We design clean, modern visuals that turn ideas into meaningful experiences</p>
+            </div>
+            <div class="serviceContainerItems">
+                <img src="https://cdn-icons-png.flaticon.com/128/2010/2010990.png" alt="develop Image">
+                <h3>Development</h3>
+                <p>We build robust, scalable web and mobile applications tailored to your business needs.</p>
+            </div>
+            <div class="serviceContainerItems">
+                <img src="https://cdn-icons-png.flaticon.com/128/5956/5956597.png" alt="Management Image">
+                <h3>Management</h3>
+                <p>We provide strategic management and oversight to ensure your projects are delivered on time and
+                    within budget.</p>
+            </div>
+            <div class="serviceContainerItems">
+                <img src="https://cdn-icons-png.flaticon.com/128/1997/1997928.png" alt="Marketing Image">
+                <h3>Marketing</h3>
+                <p>We help you reach your target audience through effective digital marketing strategies.</p>
+            </div>
+        </div>
+    </div>
+    <main>
+        <div class="aboutContainer">
+            <h1>About Us </h1>
+            <div class="aboutContainerItems">
+                <p>GM Techware Solution is a leading technology company dedicated to providing innovative solutions to
+                    businesses worldwide. Our team of experts specializes in software development, web design, digital
+                    marketing, and IT consulting. We are committed to delivering high-quality services that help our
+                    clients
+                    achieve their goals and stay ahead in the competitive market.
+                    <button>See More</button>
+                </p>
+                <img src="AboutUsImg.png" alt="">
+
+            </div>
+        </div>
+    </main>
+
+    <main>
+        <div class="contactUsContainer">
+            
+            <div class="contactUsContainerItems">
+                <form action="" class="formItems">
+                    <h1>Contact Us</h1>
+                    <label for="email" class="contactUsContainerItemsLabel">Email:</label>
+                    <input class="form-input" type="email" name="email" id="email" placeholder="Enter your email">
+                    <b id="emailError"></b>
+                    <label for="password" class="contactUsContainerItemsLabel">Password:</label>
+                    <input class="form-input" type="password" name="password" id="password" placeholder="Enter your password">
+                    <b id="passwordError"></b>
+                    <label for="textarea" class="contactUsContainerItemsLabel">Message:</label>
+                    <textarea class="form-textarea" name="message" id="message" cols="30" rows="10"
+                        placeholder="Enter your message"></textarea>
+                        <b id="messageError"></b>
+                        <label for="PhoneNumber" class="contactUsContainerItemsLabel">Phone Number:</label>
+                    <input class="form-input" type="number" id="PhoneNumber" placeholder="+92" >
+                    <b id="phoneNumberError"></b>
+                    <button type="submit" class="submitButton" onclick="input()">Submit</button>
+                </form>
+            </div>
+</main>
+<footer>
+    <div class="footer-content">
+        <h2>GM Techware Solution</h2>
+        <p>© 2024 GM Techware Solution. All rights reserved.</p></div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

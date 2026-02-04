@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: poppins, sans-serif;
+}
+
+.container {
+    margin: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: space-evenly;
+    align-items: center;
+    position: sticky;
+    margin-bottom: 30px;
+}
+
+ul {
+    display: flex;
+    padding: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+ul>li {
+    font-size: 24px;
+    list-style: none;
+    cursor: pointer;
+    color: rgb(21, 21, 104);
+    font-weight: 600;
+}
+.ul>li>a{
+    text-decoration: none;
+    color: rgb(21, 21, 104);
+    }
+
+.nav-li:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+.main-img {
+    margin-top: 30px;
+    width: 90%;
+    height: auto;
+    margin: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.Services {
+    text-align: center;
+    margin: 80px;
+}
+
+#servicesHeading:hover {
+    color: blue;
+    cursor: pointer;
+    text-decoration: underline;
+
+}
+
+#servicesParagraph {
+    font-size: 20px;
+    margin-top: 20px;
+    color: rgb(90, 87, 87);
+}
+
+.serviceContainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.serviceContainerItems {
+    margin: 30px;
+    width: 200px;
+    height: 200px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.serviceContainerItems>img {
+    width: 70px;
+    height: 70px;
+}
+
+.serviceContainerItems>h3 {
+    margin-top: 15px;
+    font-size: 22px;
+    color: rgb(21, 21, 104);
+}
+
+.serviceContainerItems>h3:hover {
+    color: blue;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.serviceContainerItems>p {
+    margin-top: 10px;
+    color: rgb(90, 87, 87);
+}
+
+.aboutContainer {
+    margin: 80px;
+    text-align: center;
+
+}
+
+.aboutContainerItems {
+   
+    margin: 30px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    height: 500px;
+}
+
+.aboutContainerItems>p {
+    font-size: 28px;
+    margin-top: 20px;
+    width: 50%;
+}
+
+.aboutContainerItems>img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+@media screen and (min-width: 320px) and (max-width: 1050px) {
+    .aboutContainerItems {
+        flex-direction: column;
+        height: auto;
+    }
+    .aboutContainerItems>p {
+        width: 50%;
+        font-size: 24px;
+        margin-top: 20px;
+        overflow: hidden;
+    }
+    .aboutContainerItems>img {
+        width: 50%;
+        margin-top: 20px;
+    }
+}
+@media screen and (min-width:330px) and (max-width: 1050px) {
+  
+    .aboutContainerItems>img {
+        width: 60%;
+        margin-top: 20px;
+        display: none;
+    }
+    
+}
+    
+
+.aboutContainerItems>p>button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto;
+}
+
+.contactUsContainerItems {
+    border-radius: 10px;
+    margin: 30px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+}
+.contactUsContainerItems>label {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: rgb(21, 21, 104);
+    font-weight: 600;
+
+} 
+.formItems {
+    border: 1px solid rgb(200, 200, 200);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.form-input {
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 5px;
+}
+.submitButton{
+    padding: 10px;
+    font-size: 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px auto;
+    width: 100px;
+}
+b{
+    color: Red;
+}
+.contactUsContainerItemsLabel {
+    font-size: 24px;
+    color: rgb(21, 21, 104);
+}
+.footer-content{
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(21, 21, 104);
+    color: white;
+}
+.footer-content>p{
+    font-size: 20px;
+}
+.footer-content:hover {
+    background-color: rgb(0, 0, 0);
+}
